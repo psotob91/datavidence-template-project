@@ -32,7 +32,7 @@ jobs:
           fetch-depth: 0  # full history so Copier's --vcs-ref=HEAD renders the tip, not the stale latest tag
 
       - name: Set up uv
-        uses: astral-sh/setup-uv@v8.2.0
+        uses: astral-sh/setup-uv@v9.0.0
 
       - name: Install Copier (pinned via requirements-ci.txt)
         run: |
